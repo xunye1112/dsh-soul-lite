@@ -27,11 +27,25 @@ dsh-soul-lite registers exactly two tools — `soul_read` and `soul_update` — 
 
 ## Install
 
+From GitHub:
+
 ```bash
-dsh plugin --profile desktop add dsh-soul-lite
+dsh plugin --profile desktop add github:xunye1112/dsh-soul-lite
+```
+
+From a packed tarball (what you get from `pnpm pack`):
+
+```bash
+pnpm pack
+dsh plugin --profile desktop add ./dsh-soul-lite-1.0.0.tgz
 ```
 
 Then restart DeepSeek Harness.
+
+> **Do not install this from a plain local directory.** `dsh plugin add <dir>`
+> symlinks the checkout into the profile, and plugin code outside `$DSH_HOME`
+> does not load — see [Things that will bite you](#things-that-will-bite-you).
+> Use a tarball or the `github:` source above.
 
 > **Do not enable this alongside `dsh-soul-md`.** Both register `soul_read` and `soul_update`, and the same duplicate rule applies — whichever activates second throws and its plugin fails to start.
 
