@@ -1,0 +1,10 @@
+# Packed artifacts — never publish these
+*.tgz
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+*.swp
+
+# Logs and local scratch
+*.log

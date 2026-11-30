@@ -1,0 +1,9 @@
+# Normalize line endings: LF in the repository, regardless of platform.
+* text=auto eol=lf
+
+# Binary assets must never be line-ending converted.
+*.svg binary
+*.png binary
+*.jpg binary
+*.webp binary
+*.tgz binary

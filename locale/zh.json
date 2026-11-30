@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "title": "Soul Lite 人设卡",
+    "description": "把一张人设卡注入 system prompt，并在插件设置页提供一个精简编辑器。注册 soul_read / soul_update，让 AI 能读取并修订自己的人设卡。每次保存会同步导出一份只读 Markdown 镜像，便于 Obsidian 或 git 读取。不含多角色切换，也不含长期记忆。",
+    "detail": "docs/DETAIL.md"
+  },
+  "panelTitle": "人设卡",
+  "activeLabel": "卡名",
+  "activeHint": "留空表示不注入。改这里只是切换注入哪一张卡，不会新建卡。",
+  "bodyLabel": "卡片正文（Markdown）",
+  "bodyHint": "每次组装 system prompt 时注入，改完从下一条消息生效。",
+  "save": "保存",
+  "saved": "已保存",
+  "notApplied": "写入没有生效，请检查当前设置",
+  "exportTitle": "Markdown 导出",
+  "exportHint": "每次保存会同步导出一份只读镜像：<DSH_HOME>/persona/<卡名>.md。导出文件是镜像，改它不会改变注入内容。",
+  "copyPath": "复制路径模板",
+  "copied": "已复制",
+  "empty": "还没有配置人设卡",
+  "byteCount": "{n} 字节"
+}

@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "title": "Soul lite persona card",
+    "description": "Injects one persona card into the system prompt and provides a small editor on the plugin settings page. Registers soul_read and soul_update so the agent can read and revise its own card. Saves also export a read-only Markdown mirror for Obsidian or git. No multi-persona switching and no long-term memory.",
+    "detail": "docs/DETAIL.md"
+  },
+  "panelTitle": "Persona card",
+  "activeLabel": "Card name",
+  "activeHint": "Leave empty to inject nothing. Changing this picks which card is injected; it does not create one.",
+  "bodyLabel": "Card body (Markdown)",
+  "bodyHint": "Injected at every prompt assembly. Edits apply from the next message.",
+  "save": "Save",
+  "saved": "Saved",
+  "notApplied": "The write did not take effect; check the current settings",
+  "exportTitle": "Markdown export",
+  "exportHint": "Every save also writes a read-only mirror at <DSH_HOME>/persona/<card>.md. The mirror is an export; editing it does not change what is injected.",
+  "copyPath": "Copy path template",
+  "copied": "Copied",
+  "empty": "No persona card configured yet",
+  "byteCount": "{n} bytes"
+}

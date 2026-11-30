@@ -1,0 +1,63 @@
+{
+  "name": "dsh-soul-lite",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Soul lite persona card: injects one persona card into the system prompt and gives a small editor in plugin settings. Exports the card as Markdown for Obsidian or git.",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xunye1112/dsh-soul-lite.git"
+  },
+  "homepage": "https://github.com/xunye1112/dsh-soul-lite#readme",
+  "bugs": {
+    "url": "https://github.com/xunye1112/dsh-soul-lite/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale",
+    "docs",
+    "scripts",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "icon": "./icon.svg",
+  "engines": {
+    "node": ">=20.18",
+    "dsh": ">=0.2.0-0 <0.3.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-plugin-manager"
+      ]
+    },
+    "compatibility": {
+      "node": ">=20.18"
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "persona",
+    "soul",
+    "system-prompt"
+  ],
+  "license": "MIT"
+}
