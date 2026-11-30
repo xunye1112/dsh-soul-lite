@@ -1,8 +1,10 @@
 {
   "name": "dsh-soul-lite",
   "version": "1.0.0",
-  "private": true,
   "type": "module",
+  "publishConfig": {
+    "access": "public"
+  },
   "description": "Soul lite persona card: injects one persona card into the system prompt and gives a small editor in plugin settings. Exports the card as Markdown for Obsidian or git.",
   "main": "index.js",
   "repository": {
